@@ -10,4 +10,13 @@ I’m **Kesh**. I built a typing test to settle an argument between my hands.
   <a href="https://4onv.github.io/uwaterloo-engineering-life-play/"><img src="./assets/waterloo.jpg" width="49%" alt="Waterloo Engineering Life — play through engineering school"></a>
 </p>
 
+### Where I’d click first
+
+- **Sky Atlas** — [Look up](https://4onv.github.io/sky-atlas-portfolio/#stars) and find the four-leaf clover. It’s a shortcut to the garage.
+- **Giulia Aero Lab** — [Take the driver’s seat](https://4onv.github.io/sky-atlas-portfolio/giulia/?view=cockpit) and press the red button on the wheel. Watch the tach settle as the V6 idles.
+- **TypeLabz** — [Type a line](https://4onv.github.io/sky-atlas-portfolio/#island/kiln-house) at the ceramic keyboard. Replay it and see which two letters made you hesitate.
+- **Waterloo Engineering Life** — [Spin for admission](https://4onv.github.io/uwaterloo-engineering-life-play/). You’ve got eight study terms and six co-ops to earn your iron ring.
+
 **Source code** &nbsp; [Sky Atlas](https://github.com/4onv/sky-atlas-portfolio) · [Giulia Aero Lab](https://github.com/4onv/giulia-aero-lab) · [TypeLabz](https://github.com/4onv/TypeLabz) · [Waterloo Engineering Life](https://github.com/4onv/uwaterloo-engineering-life-play)
+
+<a href="https://4onv.github.io/sky-atlas-portfolio/#stars"><img src="./assets/night-shift.jpg" width="100%" alt="The night shift — three cats watching a shooting star over Toronto. Visit the Star Sea."></a>
