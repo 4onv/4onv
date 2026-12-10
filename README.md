@@ -19,4 +19,4 @@ I’m **Kesh**. I built a typing test to settle an argument between my hands.
 
 **Source code** &nbsp; [Sky Atlas](https://github.com/4onv/sky-atlas-portfolio) · [Giulia Aero Lab](https://github.com/4onv/giulia-aero-lab) · [TypeLabz](https://github.com/4onv/TypeLabz) · [Waterloo Engineering Life](https://github.com/4onv/uwaterloo-engineering-life-play)
 
-<a href="https://4onv.github.io/sky-atlas-portfolio/#stars"><img src="./assets/night-shift.jpg" width="100%" alt="The night shift — three cats watching a shooting star over Toronto. Visit the Star Sea."></a>
+<a href="https://4onv.github.io/sky-atlas-portfolio/#stars"><img src="./assets/rooftop.svg" width="100%" alt="The night shift — four cats, including a blue-eyed Ragdoll, blink and swish their tails above Toronto. Visit the Star Sea."></a>
